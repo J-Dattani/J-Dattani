@@ -2,7 +2,7 @@
 
 <br>
 
-<img src="Linkedin Banner.png" width="100%" alt="Jaymin Dattani — Personal Banner"/>
+<img src="Banner.png" width="100%" alt="Jaymin Dattani — Personal Banner"/>
 
 <br><br>
 
